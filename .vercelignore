@@ -1,0 +1,7 @@
+# Referências locais (não necessárias no deploy)
+*.docx
+1.png
+2.png
+output/
+_docx_tmp/
+scripts/
